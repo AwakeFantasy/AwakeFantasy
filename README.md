@@ -14,7 +14,7 @@
 
 在 AlphaNova，我研究资产之间的相对强弱。比如，几种资产同时上涨时，哪些只是跟随市场，哪些表现得更强？我把价格走势、成交活跃度和资产间的联动结合起来，预测这种相对强弱能否延续。
 
-截至 2026 年 12 月 22 日，我提交的 **SwiftPeer** 在 [AlphaNova 第二季第三轮信号资格榜](https://www.alphanova.tech/competition/biweekly/season-2/cycle-3?tab=leaderboard)排名第 1，个人共有 4 个信号进入前 6。
+截至 2026 年 12 月 22 日，我提交的信号在 [AlphaNova 第二季第三轮信号资格榜](https://www.alphanova.tech/competition/biweekly/season-2/cycle-3?tab=leaderboard)上**位列第一**，另有 3 个信号进入前 6。
 
 ### 🧠 Machine Learning
 
